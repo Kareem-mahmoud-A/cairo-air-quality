@@ -3,6 +3,10 @@
 One year of hourly air pollution data for central Cairo (2025), used to answer one
 question: **does the daily rhythm of the city's air look like traffic?**
 
+![PM2.5 by month across the year.](outputs/pm25_by_month.png)
+
+*PM2.5 by month across the year of hourly data.*
+
 Nitrogen dioxide (NO2) is produced mostly by vehicle engines, so its shape through the
 day is a fingerprint of traffic. PM2.5 (fine dust) comes from traffic, industry,
 construction and burning, and stays in the air longer.
